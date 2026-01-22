@@ -1,161 +1,115 @@
-DemoQA Automation Testing Project
-Project Overview
+# DemoQA Automation Testing - Assignment 5
 
-This project is an automated UI testing framework developed for the DemoQA website using Selenium WebDriver, TestNG, and Java.
-The purpose of this project is to demonstrate automated testing concepts, logging, reporting, screenshot capturing, and proper test documentation as part of the assignment requirements.
+## Project Overview
+This project was developed as part of **Assignment 5 (TestNG Automation Testing)**.  
+The goal is to demonstrate automated UI testing using **Selenium WebDriver**, **TestNG**, **Log4j**, and **Extent Reports** on the **DemoQA** web application.
 
-The following functionalities are tested:
+The project includes:
+- Test lifecycle management (setup & teardown)
+- Automated test cases
+- Logging to file
+- HTML test execution report
+- Automatic screenshots on failure
 
-Text Box form submission
+---
 
-Buttons interactions
+## Tested Application
+**Website:** https://demoqa.com  
+**Selected Modules:**
+- Text Box
+- Buttons
+- Alerts
 
-Browser Alerts handling
+---
 
-Technology Stack
+## Technologies Used
+- **Java 17**
+- **Maven**
+- **Selenium WebDriver**
+- **TestNG**
+- **Log4j2**
+- **Extent Reports**
+- **ChromeDriver**
 
-Programming Language: Java
+## Implemented Test Cases
 
-Automation Tool: Selenium WebDriver
+### TC-01: Text Box Form Submission
+**Steps:**
+1. Open Text Box page
+2. Fill all required fields
+3. Click Submit button
+4. Verify output data
 
-Test Framework: TestNG
+**Expected Result:**  
+Entered data is displayed correctly.
 
-Build Tool: Maven
+---
 
-Logging Framework: Log4j2
+### TC-02: Buttons Interaction
+**Steps:**
+1. Open Buttons page
+2. Perform double click
+3. Perform right click
+4. Perform dynamic click
 
-Reporting Tool: Extent Reports
+**Expected Result:**  
+Correct confirmation messages are displayed for each action.
 
-Browser: Google Chrome
+---
 
-Project Structure
-src
- └── test
-     ├── java
-     │   ├── base
-     │   │   └── BaseTest.java
-     │   ├── tests
-     │   │   ├── TextBoxTest.java
-     │   │   ├── ButtonsTest.java
-     │   │   └── AlertsTest.java
-     │   └── utils
-     │       ├── ExtentManager.java
-     │       ├── LoggerUtil.java
-     │       └── ScreenshotUtil.java
-     └── resources
-         ├── log4j2.xml
-         └── testng.xml
-logs
-reports
-screenshots
-pom.xml
-README.md
+### TC-03: Browser Alerts Handling
+**Steps:**
+1. Open Alerts page
+2. Handle simple alert
+3. Handle confirmation alert
+4. Handle prompt alert
 
-Setup Instructions
-Prerequisites
+**Expected Result:**  
+All alerts are handled successfully and prompt input is displayed.
 
-Java JDK 11 or higher
+---
 
-Maven
+## Screenshots & Reporting
+- **Automatic screenshots** are captured on test failure
+- Screenshots are attached to the **Extent HTML Report**
+- Logs and failure details are included in the report
 
-Google Chrome browser
+---
 
-ChromeDriver compatible with the installed Chrome version
+## Logging
+Logging is implemented using **Log4j2**:
+- Test start and end
+- Main test steps
+- Errors and failures
+- Logs are written to `logs/test-execution.log`
 
-IDE (IntelliJ IDEA or Eclipse)
+---
 
-Project Setup
-
-Clone the repository:
-
-git clone <repository-link>
-
-
-Navigate to the project directory:
-
-cd Assignment5-DemoQA
-
-
-Install dependencies:
-
-mvn clean install
-
-Test Execution
-
-To execute all tests, run:
-
-mvn test
-
-
-Alternatively, tests can be executed using the testng.xml file directly from the IDE.
-
-Test Cases
-TextBoxTest
-
-Opens the Text Box page
-
-Enters user data into input fields
-
-Submits the form
-
-Verifies that the submitted data is displayed correctly
-
-ButtonsTest
-
-Performs double-click action
-
-Performs right-click action
-
-Performs dynamic click
-
-Verifies that appropriate confirmation messages are displayed
-
-AlertsTest
-
-Handles simple alert
-
-Handles confirmation alert
-
-Handles prompt alert
-
-Verifies alert handling results
-
-Logging
-
-Logging is implemented using Log4j2.
-
-The following information is logged:
-
-Test start and end
-
-Main test execution steps
-
-Errors and failures
-
-Logs are written to a file located in the logs directory.
-
-Screenshots
-
-Screenshots are captured automatically when a test fails
-
-Screenshots are saved in the screenshots directory
-
-Screenshots are attached to the HTML test report
-
-Test Report
-
-An HTML test execution report is generated using Extent Reports.
+## Test Report
+After execution, an **HTML test report** is generated
 
 The report includes:
+- Test execution summary (Pass / Fail)
+- Individual test case results
+- Expected vs Actual results
+- Logs
+- Screenshots on failure
 
-Test execution summary (pass/fail)
+---
 
-Individual test case results
+## How to Run the Tests
 
-Expected vs actual results
+### Prerequisites
+- Java 17 installed
+- Maven installed
+- Google Chrome installed
 
-Logs
+---
 
-Screenshots for failed tests
+### Execution Steps
+```bash
+git clone https://github.com/Dinara231559/SQAT.-Assignment5.git
+cd Assignment_5.Dinara
+mvn clean test
 
-The report is located in the reports directory.
+
