@@ -1,0 +1,7 @@
+base\BaseTest.class
+tests\TextBoxTest.class
+tests\ButtonsTest.class
+utils\LoggerUtil.class
+utils\ScreenshotUtil.class
+tests\AlertsTest.class
+utils\ExtentManager.class
