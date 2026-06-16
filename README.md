@@ -108,8 +108,8 @@ The report includes:
 
 ### Execution Steps
 ```bash
-git clone https://github.com/Dinara231559/SQAT.-Assignment5.git
-cd Assignment_5.Dinara
+git clone https://github.com/abdukhamitova/selenium-testing.git
+cd selenium-testing
 mvn clean test
 
 
